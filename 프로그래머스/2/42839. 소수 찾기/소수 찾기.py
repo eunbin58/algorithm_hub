@@ -6,7 +6,6 @@
 def solution(numbers):
     answer=0
     N=len(numbers)
-    # print(N)
     visited = [False]*N
     result=[]
     s=set()
@@ -16,7 +15,6 @@ def solution(numbers):
             count=''
             for j in result:
                 count+=j
-            # print(type(count))
             if (count[0]!='0'):
                 s.add(int(count))
             
@@ -32,10 +30,8 @@ def solution(numbers):
             result.pop()
             visited[i]=False
             
-        # print(result)
             
     permutation()
-    # print(s)
     
     result=0
     for j in s:
